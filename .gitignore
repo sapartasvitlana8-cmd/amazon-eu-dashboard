@@ -1,0 +1,28 @@
+# Secrets — НІКОЛИ не комітити
+.env
+.env.local
+*.pem
+*.key
+
+# Дані Amazon (приватна інформація брендів)
+data/raw/*.csv
+data/raw/*.xlsx
+
+# Metabase Docker volume
+metabase-data/
+
+# Node / n8n
+node_modules/
+*.log
+npm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Тимчасові файли
+*.tmp
+*.bak
